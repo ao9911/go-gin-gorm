@@ -1,0 +1,6 @@
+{"level":"info","event_time":"1782314787","msg":"http server succeed listening at "}
+{"level":"info","event_time":"1782314932","msg":"Shutdown Server ..."}
+{"level":"info","event_time":"1782314932","msg":"Server exiting"}
+{"level":"info","event_time":"1782315009","msg":"http server succeed listening at :8080"}
+{"level":"info","event_time":"1782315050","msg":"Shutdown Server ..."}
+{"level":"info","event_time":"1782315050","msg":"Server exiting"}

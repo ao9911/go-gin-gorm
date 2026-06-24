@@ -1,0 +1,3 @@
+{"level":"info","event_time":"1782282128","msg":"http server succeed listening at :8080"}
+{"level":"info","event_time":"1782282240","msg":"Shutdown Server ..."}
+{"level":"info","event_time":"1782282240","msg":"Server exiting"}
